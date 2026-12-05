@@ -16,15 +16,17 @@ const contactRoutes = require("./routes/contactRoutes");
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-// Allow local frontend and deployed Vercel frontend
+// Allowed frontend origins
 const allowedOrigins = [
   "http://localhost:5173",
+  "https://flex-fit-blue.vercel.app",
   ...(process.env.CORS_ORIGIN || "")
     .split(",")
     .map(origin => origin.trim())
     .filter(Boolean)
 ];
 
+// CORS configuration
 app.use(cors({
   origin: (origin, callback) => {
     if (!origin || allowedOrigins.includes(origin)) {
