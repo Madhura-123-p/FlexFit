@@ -1,0 +1,163 @@
+
+/* =====================================================
+   FLEXFIT — GLOBAL DESIGN SYSTEM
+   OLD MONEY / HERITAGE ATHLETIC CLUB
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --forest: #243B30;
+  --forest-dark: #182B22;
+  --forest-light: #405A48;
+  --olive: #66745A;
+  --olive-light: #899078;
+
+  --ivory: #F4F0E7;
+  --cream: #FBF9F3;
+  --parchment: #EAE3D5;
+  --champagne: #D9CFBA;
+
+  --gold: #B99B66;
+  --gold-light: #D2BC91;
+  --bronze: #8B7652;
+
+  --espresso: #302D27;
+  --muted: #777267;
+  --border: #DED6C7;
+
+  --heading-font: 'Playfair Display', Georgia, serif;
+  --body-font: 'DM Sans', Arial, sans-serif;
+
+  --shadow-soft: 0 8px 28px rgba(36, 59, 48, 0.07);
+  --shadow-medium: 0 14px 38px rgba(36, 59, 48, 0.12);
+
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  min-width: 320px;
+  background: var(--ivory);
+  color: var(--espresso);
+  font-family: var(--body-font);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--body-font);
+}
+
+button,
+input,
+textarea,
+select {
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--forest);
+  font-family: var(--heading-font);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.75;
+}
+
+::selection {
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  /* FLEXFIT — APP.CSS VARIABLE COMPATIBILITY */
+
+  --ff-forest: var(--forest);
+  --ff-forest-dark: var(--forest-dark);
+  --ff-forest-deep: #17271F;
+  --ff-forest-light: var(--forest-light);
+
+  --ff-ivory: var(--ivory);
+  --ff-cream: var(--cream);
+  --ff-paper: #F0EBDD;
+  --ff-white: #FFFFFF;
+
+  --ff-gold: var(--gold);
+  --ff-gold-light: var(--gold-light);
+  --ff-bronze: var(--bronze);
+
+  --ff-espresso: var(--espresso);
+  --ff-muted: var(--muted);
+  --ff-border: var(--border);
+
+  --ff-danger: #A4473F;
+  --ff-shadow: var(--shadow-soft);
+  --ff-shadow-deep: 0 20px 55px rgba(15, 31, 23, 0.22);
+
+  --ff-heading: var(--heading-font);
+  --ff-body: var(--body-font);
+
+}
+
+main {
+  flex: 1;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
